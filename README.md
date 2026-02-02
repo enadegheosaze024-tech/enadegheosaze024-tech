@@ -1,12 +1,13 @@
 # Hi there, I'm Enadeghe Osaze 
 
-### 📊 Data Analyst | Python Power-User | Insight Finder
+### 📊 Data Analyst | Python Power-User | Insight Finder 
+
 
 I am a Data Analyst passionate about turning messy datasets into clear business stories. Recently, I completed the **freeCodeCamp Data Analysis with Python** certification, where I built 5 end-to-end data projects.
 
 I am based in Portharcourt, Nigeria 
-contact me at 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:enadegheosaretin@gmail.com)
+
+
 
 
 
@@ -32,7 +33,9 @@ contact me at
 
 
 
-### 📫 Connect with Me
+### 📫 Contact and Connect with Me via: 
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:enadegheosaretin@gmail.com)
+
 
 [![Twitter](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/KingOsaze19?t=V6wE3gAK6yZyc-f_arxOTA&s=09)
 
