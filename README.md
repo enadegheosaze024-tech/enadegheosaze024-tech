@@ -4,6 +4,11 @@
 
 I am a Data Analyst passionate about turning messy datasets into clear business stories. Recently, I completed the **freeCodeCamp Data Analysis with Python** certification, where I built 5 end-to-end data projects.
 
+I am based in Portharcourt, Nigeria 
+contact me at 
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:enadegheosaretin@gmail.com)
+
+
 
 
 ###  My Tech Stack
