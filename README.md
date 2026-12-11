@@ -3,7 +3,7 @@
 ### 📊 Data Analyst | Python Power-User | Insight Finder 
 
 
-I am a Data Analyst passionate about turning messy datasets into clear business stories. Recently, I completed the **freeCodeCamp Data Analysis with Python** certification, where I built 5 end-to-end data projects.
+I am a Tech Enthusiast passionate about turning messy datasets into clear business stories. Recently, I completed the **freeCodeCamp Data Analysis with Python** certification, where I built 5 end-to-end data projects.
 
 I am based in Portharcourt, Nigeria 
 
